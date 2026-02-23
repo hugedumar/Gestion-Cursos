@@ -1,6 +1,6 @@
 # bases de datos
-*.sqlite3
+Universidad.sqlite3
 
 # carpetas de data
-venv
-_pycache_
+venv/
+_pycache_/
