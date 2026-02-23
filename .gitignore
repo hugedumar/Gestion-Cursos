@@ -1,6 +1,10 @@
 # bases de datos
 Universidad.sqlite3
+*.sqlite3
 
-# carpetas de data
+# entorno virtual
 venv/
-_pycache_/
+
+# python cache
+__pycache__/
+*.pyc
